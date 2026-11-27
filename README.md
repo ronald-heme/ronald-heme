@@ -28,6 +28,18 @@ These experiences have helped me develop strong communication, collaboration, ad
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
+## 🗂️ My Projects
+
+Here are some of the projects I've developed, showcasing my experience with Python, databases, and software development.
+
+🍕 Pizza Cost Calculator
+A Python-based application that calculates pizza costs based on ingredients, sizes, and other pricing factors. Demonstrates Python programming, calculations, and application logic.
+
+🎵 Lyrics Search Database
+A database-driven project designed to search and retrieve song lyrics efficiently. Demonstrates database management, data organization, and search functionality.
+
+*Note: This project is currently private.*
+
 ## 🤝 To connect further...
 💼 LinkedIn: [ronald-hemesath](https://www.linkedin.com/in/ronald-hemesath/)
 
