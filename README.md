@@ -32,10 +32,10 @@ These experiences have helped me develop strong communication, collaboration, ad
 
 Here are some of the projects I've developed, showcasing my experience with Python, databases, and software development.
 
-🍕 Pizza Cost Calculator
+**🍕 Pizza Cost Calculator**
 A Python-based application that calculates pizza costs based on ingredients, sizes, and other pricing factors. Demonstrates Python programming, calculations, and application logic.
 
-🎵 Lyrics Search Database
+**🎵 Lyrics Search Database**
 A database-driven project designed to search and retrieve song lyrics efficiently. Demonstrates database management, data organization, and search functionality.
 
 *Note: This project is currently private.*
